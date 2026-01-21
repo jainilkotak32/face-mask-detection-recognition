@@ -1,6 +1,6 @@
 # Face Mask Detection and Recognition System
 
-A real-time face mask detection and face recognition system built with Python, OpenCV, and Streamlit. This application combines deep learning models to detect whether people are wearing face masks and recognize known individuals.
+A real-time face mask detection and face recognition system built with Python, OpenCV, and Streamlit. This application combines deep learning models to detect whether people are wearing face masks and recognize known individuals even when they have their mask on. This project is an updated version of my college project with a modified UI.
 
 ## Features
 
@@ -9,9 +9,7 @@ A real-time face mask detection and face recognition system built with Python, O
 - **Live Mask Detection**: Real-time webcam feed for mask detection with confidence scores
 - **Image Mask Detection**: Upload images to detect face masks
 - **Manage Known Faces**: Add, view, and delete known faces for the recognition system
-- **Multi-face Detection**: Detect and recognize multiple faces in a single frame
-- **Confidence Scoring**: Displays confidence percentages for mask detection
-- **Color-coded Results**: Green for masked/recognized, red for unmasked/unknown
+
 
 ## Requirements
 
