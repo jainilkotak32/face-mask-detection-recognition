@@ -80,7 +80,6 @@ face-mask-detection-recognition/
 │   ├── face_extractor.py       # Face extraction logic
 │   ├── face_manager.py         # Face encoding management
 │   ├── face_recognizer.py      # Recognition logic
-│   ├── __pycache__/
 │   └── data/
 │       └── metadata.json       # Known faces storage
 └── frontend/
